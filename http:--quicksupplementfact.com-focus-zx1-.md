@@ -1,0 +1,2 @@
+<a href="http://quicksupplementfact.com/focus-zx1/">Focus Zx1</a> To severe physical or emotional shocks : this is the amnesia that occurs as a result of an accident or a nervous shock. Curiously this type of amnesia is very selective, in the sense that certain memories or knowledge disappear completely while others remain w Focus Zx1 hout any alteration. The process of recovery in long-term memory Part of the long-term memory recovery process is automatic.  Focus Zx1  triggers  Focus Zx1 self according to events. 
+http://quicksupplementfact.com/focus-zx1/
